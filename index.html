@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RYX日月星 · 资本市场数据看板</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- 顶部 -->
+        <div class="header">
+            <h1>日月星</h1>
+            <div class="subtitle">RYX CAPITAL MARKET DASHBOARD</div>
+            <div class="update-time">数据加载中...</div>
+        </div>
+
+        <!-- Tab导航 -->
+        <div class="tab-nav">
+            <button class="tab-btn" data-tab="sun" onclick="switchTab('sun')">日</button>
+            <button class="tab-btn" data-tab="moon" onclick="switchTab('moon')">月</button>
+            <button class="tab-btn" data-tab="star" onclick="switchTab('star')">星</button>
+        </div>
+
+        <!-- ===== 日视图 ===== -->
+        <div id="view-sun" class="view">
+            <!-- 摘要 -->
+            <div class="card summary-card">
+                <div class="summary-text" id="sun-summary">数据加载中...</div>
+            </div>
+
+            <!-- 四大指数 -->
+            <div class="index-grid" id="sun-indices"></div>
+
+            <!-- 统计 -->
+            <div class="stats-row">
+                <div class="card stat-card">
+                    <div class="stat-label">两市成交额</div>
+                    <div class="stat-value" id="stat-turnover">--</div>
+                    <div class="stat-sub">单位：亿元</div>
+                </div>
+                <div class="card stat-card">
+                    <div class="stat-label">北向资金净流入</div>
+                    <div class="stat-value" id="stat-north">--</div>
+                    <div class="stat-sub">单位：亿元</div>
+                </div>
+                <div class="card stat-card">
+                    <div class="stat-label">融资余额</div>
+                    <div class="stat-value" id="stat-margin">--</div>
+                    <div class="stat-sub">单位：亿元</div>
+                </div>
+            </div>
+
+            <!-- 指数走势 -->
+            <div class="chart-row">
+                <div class="card chart-container">
+                    <div class="card-title">近30日指数走势</div>
+                    <div style="height:320px"><canvas id="chart-index-trend"></canvas></div>
+                </div>
+            </div>
+
+            <!-- 行业涨跌 -->
+            <div class="card">
+                <div class="card-title">行业涨跌排名</div>
+                <div class="industry-list" id="industry-list"></div>
+            </div>
+        </div>
+
+        <!-- ===== 月视图 ===== -->
+        <div id="view-moon" class="view">
+            <!-- 周度趋势 -->
+            <div class="chart-row">
+                <div class="card chart-container">
+                    <div class="card-title">周度成交额与上证涨跌</div>
+                    <div style="height:320px"><canvas id="chart-weekly-trend"></canvas></div>
+                </div>
+            </div>
+
+            <!-- 行业热力图 -->
+            <div class="card">
+                <div class="card-title">行业涨跌热力图（最新交易日）</div>
+                <div class="heatmap-grid" id="industry-heatmap"></div>
+            </div>
+        </div>
+
+        <!-- ===== 星视图 ===== -->
+        <div id="view-star" class="view">
+            <div id="star-overview"></div>
+
+            <!-- 长期走势 -->
+            <div class="chart-row">
+                <div class="card chart-container">
+                    <div class="card-title">近60日累计涨跌幅对比</div>
+                    <div style="height:350px"><canvas id="chart-longterm"></canvas></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

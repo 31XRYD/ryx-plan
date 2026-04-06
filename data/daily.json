@@ -1,0 +1,3371 @@
+[
+  {
+    "date": "2025-12-31",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 3968.84,
+        "open": 3968.726,
+        "high": 3977.536,
+        "low": 3955.487,
+        "change_pct": 0,
+        "volume": 49075149000,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13525.022,
+        "open": 13627.264,
+        "high": 13642.527,
+        "low": 13491.675,
+        "change_pct": 0,
+        "volume": 71339644106,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3203.172,
+        "open": 3247.737,
+        "high": 3254.89,
+        "low": 3198.248,
+        "change_pct": 0,
+        "volume": 20619816729,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1344.2,
+        "open": 1367.166,
+        "high": 1368.48,
+        "low": 1342.683,
+        "change_pct": 0,
+        "volume": 730691500,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "4大指数全线下跌"
+  },
+  {
+    "date": "2026-01-05",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4023.417,
+        "open": 3986.972,
+        "high": 4025.263,
+        "low": 3983.576,
+        "change_pct": 1.38,
+        "volume": 59695045500,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13828.63,
+        "open": 13633.634,
+        "high": 13828.967,
+        "low": 13633.634,
+        "change_pct": 2.24,
+        "volume": 83035712330,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3294.551,
+        "open": 3229.933,
+        "high": 3295.286,
+        "low": 3229.933,
+        "change_pct": 2.85,
+        "volume": 26314261047,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1403.414,
+        "open": 1360.897,
+        "high": 1403.535,
+        "low": 1360.897,
+        "change_pct": 4.41,
+        "volume": 1034546600,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-01-06",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4083.667,
+        "open": 4026.016,
+        "high": 4083.667,
+        "low": 4025.088,
+        "change_pct": 1.5,
+        "volume": 70247227000,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14022.552,
+        "open": 13830.303,
+        "high": 14024.119,
+        "low": 13827.793,
+        "change_pct": 1.4,
+        "volume": 93183264755,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3319.292,
+        "open": 3279.811,
+        "high": 3321.436,
+        "low": 3265.729,
+        "change_pct": 0.75,
+        "volume": 27815065515,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1429.302,
+        "open": 1401.789,
+        "high": 1442.104,
+        "low": 1400.405,
+        "change_pct": 1.84,
+        "volume": 1182033200,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-01-07",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4085.772,
+        "open": 4083.843,
+        "high": 4098.777,
+        "low": 4069.436,
+        "change_pct": 0.05,
+        "volume": 68338435200,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14030.559,
+        "open": 14062.021,
+        "high": 14111.175,
+        "low": 13935.528,
+        "change_pct": 0.06,
+        "volume": 91357518913,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3329.693,
+        "open": 3331.341,
+        "high": 3351.216,
+        "low": 3298.553,
+        "change_pct": 0.31,
+        "volume": 27164105082,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1443.388,
+        "open": 1442.507,
+        "high": 1452.045,
+        "low": 1427.98,
+        "change_pct": 0.99,
+        "volume": 1233854800,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-01-08",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4082.979,
+        "open": 4077.715,
+        "high": 4093.872,
+        "low": 4067.122,
+        "change_pct": -0.07,
+        "volume": 66613133700,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13959.482,
+        "open": 13971.892,
+        "high": 14033.594,
+        "low": 13883.808,
+        "change_pct": -0.51,
+        "volume": 92028837770,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3302.307,
+        "open": 3308.738,
+        "high": 3328.955,
+        "low": 3285.164,
+        "change_pct": -0.82,
+        "volume": 28086491869,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1455.173,
+        "open": 1441.186,
+        "high": 1483.231,
+        "low": 1441.186,
+        "change_pct": 0.82,
+        "volume": 1348228800,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "指数分化，1/4指数收红"
+  },
+  {
+    "date": "2026-01-09",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4120.426,
+        "open": 4086.762,
+        "high": 4121.723,
+        "low": 4083.616,
+        "change_pct": 0.92,
+        "volume": 72983798500,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14120.151,
+        "open": 13917.782,
+        "high": 14139.536,
+        "low": 13917.782,
+        "change_pct": 1.15,
+        "volume": 101352753560,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3327.813,
+        "open": 3279.376,
+        "high": 3330.012,
+        "low": 3269.993,
+        "change_pct": 0.77,
+        "volume": 33328063500,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1475.968,
+        "open": 1442.224,
+        "high": 1477.239,
+        "low": 1437.577,
+        "change_pct": 1.43,
+        "volume": 1330640500,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-01-12",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4165.287,
+        "open": 4134.893,
+        "high": 4168.357,
+        "low": 4119.879,
+        "change_pct": 1.09,
+        "volume": 83945608900,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14366.908,
+        "open": 14186.863,
+        "high": 14391.28,
+        "low": 14089.593,
+        "change_pct": 1.75,
+        "volume": 115264352804,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3388.341,
+        "open": 3323.636,
+        "high": 3398.05,
+        "low": 3282.389,
+        "change_pct": 1.82,
+        "volume": 40685183170,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1511.836,
+        "open": 1490.499,
+        "high": 1515.107,
+        "low": 1478.847,
+        "change_pct": 2.43,
+        "volume": 1567591900,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-01-13",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4138.759,
+        "open": 4169.704,
+        "high": 4179.702,
+        "low": 4126.234,
+        "change_pct": -0.64,
+        "volume": 86838271700,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14169.397,
+        "open": 14397.685,
+        "high": 14458.885,
+        "low": 14113.174,
+        "change_pct": -1.37,
+        "volume": 119510202373,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3321.889,
+        "open": 3390.688,
+        "high": 3416.837,
+        "low": 3307.631,
+        "change_pct": -1.96,
+        "volume": 41954770103,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1469.57,
+        "open": 1508.183,
+        "high": 1511.653,
+        "low": 1460.409,
+        "change_pct": -2.8,
+        "volume": 1523474700,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "4大指数全线下跌"
+  },
+  {
+    "date": "2026-01-14",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4126.093,
+        "open": 4138.645,
+        "high": 4190.866,
+        "low": 4103.621,
+        "change_pct": -0.31,
+        "volume": 95255128900,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14248.599,
+        "open": 14194.112,
+        "high": 14459.214,
+        "low": 14099.981,
+        "change_pct": 0.56,
+        "volume": 131211872906,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3349.138,
+        "open": 3333.171,
+        "high": 3403.954,
+        "low": 3308.627,
+        "change_pct": 0.82,
+        "volume": 43995841831,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1500.911,
+        "open": 1479.295,
+        "high": 1532.578,
+        "low": 1479.295,
+        "change_pct": 2.13,
+        "volume": 1777974500,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，3/4指数收红"
+  },
+  {
+    "date": "2026-01-15",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4112.601,
+        "open": 4106.224,
+        "high": 4133.073,
+        "low": 4096.85,
+        "change_pct": -0.33,
+        "volume": 68025079100,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14306.726,
+        "open": 14158.662,
+        "high": 14328.596,
+        "low": 14155.498,
+        "change_pct": 0.41,
+        "volume": 97152761162,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3367.917,
+        "open": 3318.109,
+        "high": 3372.474,
+        "low": 3309.062,
+        "change_pct": 0.56,
+        "volume": 30757654761,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1493.945,
+        "open": 1491.232,
+        "high": 1504.844,
+        "low": 1468.024,
+        "change_pct": -0.46,
+        "volume": 1408817300,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "指数分化，2/4指数收红"
+  },
+  {
+    "date": "2026-01-16",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4101.913,
+        "open": 4127.063,
+        "high": 4140.225,
+        "low": 4091.811,
+        "change_pct": -0.26,
+        "volume": 76358846500,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14281.08,
+        "open": 14374.535,
+        "high": 14424.351,
+        "low": 14257.59,
+        "change_pct": -0.18,
+        "volume": 90689452564,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3361.017,
+        "open": 3394.346,
+        "high": 3407.862,
+        "low": 3354.649,
+        "change_pct": -0.2,
+        "volume": 29998155132,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1514.068,
+        "open": 1509.7,
+        "high": 1528.783,
+        "low": 1495.679,
+        "change_pct": 1.35,
+        "volume": 1676577600,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "指数分化，1/4指数收红"
+  },
+  {
+    "date": "2026-01-19",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4114.0,
+        "open": 4090.719,
+        "high": 4126.518,
+        "low": 4090.057,
+        "change_pct": 0.29,
+        "volume": 68890587000,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14294.053,
+        "open": 14221.926,
+        "high": 14392.875,
+        "low": 14221.926,
+        "change_pct": 0.09,
+        "volume": 83220501869,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3337.608,
+        "open": 3340.936,
+        "high": 3383.789,
+        "low": 3326.134,
+        "change_pct": -0.7,
+        "volume": 25640521661,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1506.857,
+        "open": 1513.59,
+        "high": 1525.122,
+        "low": 1502.725,
+        "change_pct": -0.48,
+        "volume": 1287625700,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "指数分化，2/4指数收红"
+  },
+  {
+    "date": "2026-01-20",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4113.649,
+        "open": 4116.366,
+        "high": 4128.93,
+        "low": 4080.294,
+        "change_pct": -0.01,
+        "volume": 73436249600,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14155.628,
+        "open": 14307.552,
+        "high": 14337.125,
+        "low": 14033.224,
+        "change_pct": -0.97,
+        "volume": 88192190857,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3277.979,
+        "open": 3340.456,
+        "high": 3347.944,
+        "low": 3257.435,
+        "change_pct": -1.79,
+        "volume": 26073148031,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1482.994,
+        "open": 1508.367,
+        "high": 1525.809,
+        "low": 1473.194,
+        "change_pct": -1.58,
+        "volume": 1403065800,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "4大指数全线下跌"
+  },
+  {
+    "date": "2026-01-21",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4116.94,
+        "open": 4103.529,
+        "high": 4135.959,
+        "low": 4103.529,
+        "change_pct": 0.08,
+        "volume": 66698950700,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14255.125,
+        "open": 14102.212,
+        "high": 14320.936,
+        "low": 14102.212,
+        "change_pct": 0.7,
+        "volume": 79338785281,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3295.523,
+        "open": 3270.127,
+        "high": 3329.502,
+        "low": 3270.127,
+        "change_pct": 0.54,
+        "volume": 23018590975,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1535.393,
+        "open": 1482.658,
+        "high": 1546.049,
+        "low": 1482.658,
+        "change_pct": 3.53,
+        "volume": 1444741400,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-01-22",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4122.576,
+        "open": 4126.072,
+        "high": 4140.838,
+        "low": 4109.923,
+        "change_pct": 0.14,
+        "volume": 70969540900,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14327.045,
+        "open": 14313.635,
+        "high": 14374.511,
+        "low": 14223.344,
+        "change_pct": 0.5,
+        "volume": 82251430016,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3328.647,
+        "open": 3312.751,
+        "high": 3337.272,
+        "low": 3280.317,
+        "change_pct": 1.01,
+        "volume": 23538932550,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1541.638,
+        "open": 1563.38,
+        "high": 1574.966,
+        "low": 1530.245,
+        "change_pct": 0.41,
+        "volume": 1521219400,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-01-23",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4136.164,
+        "open": 4130.108,
+        "high": 4143.75,
+        "low": 4120.204,
+        "change_pct": 0.33,
+        "volume": 78211545400,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14439.658,
+        "open": 14349.012,
+        "high": 14449.84,
+        "low": 14320.515,
+        "change_pct": 0.79,
+        "volume": 98269910191,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3349.503,
+        "open": 3334.017,
+        "high": 3349.503,
+        "low": 3316.654,
+        "change_pct": 0.63,
+        "volume": 29347937166,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1553.707,
+        "open": 1530.285,
+        "high": 1553.707,
+        "low": 1523.501,
+        "change_pct": 0.78,
+        "volume": 2124468700,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-01-26",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4132.605,
+        "open": 4144.778,
+        "high": 4160.985,
+        "low": 4124.7,
+        "change_pct": -0.09,
+        "volume": 88743973100,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14316.637,
+        "open": 14492.425,
+        "high": 14532.896,
+        "low": 14277.67,
+        "change_pct": -0.85,
+        "volume": 102322809048,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3319.149,
+        "open": 3365.606,
+        "high": 3367.992,
+        "low": 3304.356,
+        "change_pct": -0.91,
+        "volume": 31480672335,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1532.796,
+        "open": 1556.568,
+        "high": 1575.452,
+        "low": 1529.316,
+        "change_pct": -1.35,
+        "volume": 2123161200,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "4大指数全线下跌"
+  },
+  {
+    "date": "2026-01-27",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4139.904,
+        "open": 4125.216,
+        "high": 4158.802,
+        "low": 4101.83,
+        "change_pct": 0.18,
+        "volume": 75499086900,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14329.906,
+        "open": 14283.777,
+        "high": 14403.596,
+        "low": 14105.126,
+        "change_pct": 0.09,
+        "volume": 90968627621,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3342.599,
+        "open": 3316.021,
+        "high": 3366.683,
+        "low": 3277.257,
+        "change_pct": 0.71,
+        "volume": 26646005109,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1555.978,
+        "open": 1530.07,
+        "high": 1562.579,
+        "low": 1507.406,
+        "change_pct": 1.51,
+        "volume": 1978728100,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-01-28",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4151.238,
+        "open": 4150.215,
+        "high": 4170.147,
+        "low": 4138.019,
+        "change_pct": 0.27,
+        "volume": 82302674800,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14342.895,
+        "open": 14371.955,
+        "high": 14411.651,
+        "low": 14234.886,
+        "change_pct": 0.09,
+        "volume": 88302545987,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3323.562,
+        "open": 3359.788,
+        "high": 3361.14,
+        "low": 3301.048,
+        "change_pct": -0.57,
+        "volume": 25814224847,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1554.804,
+        "open": 1566.188,
+        "high": 1569.435,
+        "low": 1535.905,
+        "change_pct": -0.08,
+        "volume": 1554361000,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "指数分化，2/4指数收红"
+  },
+  {
+    "date": "2026-01-29",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4157.985,
+        "open": 4155.919,
+        "high": 4170.214,
+        "low": 4138.299,
+        "change_pct": 0.16,
+        "volume": 90590837100,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14300.076,
+        "open": 14332.703,
+        "high": 14418.089,
+        "low": 14252.197,
+        "change_pct": -0.3,
+        "volume": 99391556398,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3304.51,
+        "open": 3322.48,
+        "high": 3356.485,
+        "low": 3298.588,
+        "change_pct": -0.57,
+        "volume": 29496322405,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1507.64,
+        "open": 1550.989,
+        "high": 1560.645,
+        "low": 1507.299,
+        "change_pct": -3.03,
+        "volume": 1640834400,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "指数分化，1/4指数收红"
+  },
+  {
+    "date": "2026-01-30",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4117.948,
+        "open": 4131.993,
+        "high": 4152.85,
+        "low": 4064.777,
+        "change_pct": -0.96,
+        "volume": 80434274600,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14205.893,
+        "open": 14214.141,
+        "high": 14291.574,
+        "low": 13923.955,
+        "change_pct": -0.66,
+        "volume": 90232292535,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3346.355,
+        "open": 3301.541,
+        "high": 3369.245,
+        "low": 3255.648,
+        "change_pct": 1.27,
+        "volume": 26302631763,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1509.402,
+        "open": 1501.512,
+        "high": 1522.329,
+        "low": 1465.324,
+        "change_pct": 0.12,
+        "volume": 1486558300,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "指数分化，2/4指数收红"
+  },
+  {
+    "date": "2026-02-02",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4015.746,
+        "open": 4079.708,
+        "high": 4103.407,
+        "low": 4013.656,
+        "change_pct": -2.48,
+        "volume": 73295369800,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13824.352,
+        "open": 14128.868,
+        "high": 14213.612,
+        "low": 13815.282,
+        "change_pct": -2.69,
+        "volume": 81114236364,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3264.111,
+        "open": 3368.141,
+        "high": 3390.299,
+        "low": 3262.122,
+        "change_pct": -2.46,
+        "volume": 23854360757,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1450.898,
+        "open": 1492.811,
+        "high": 1508.543,
+        "low": 1450.098,
+        "change_pct": -3.88,
+        "volume": 1315396700,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "4大指数全线下跌"
+  },
+  {
+    "date": "2026-02-03",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4067.738,
+        "open": 4043.906,
+        "high": 4069.418,
+        "low": 4002.782,
+        "change_pct": 1.29,
+        "volume": 63768424900,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14127.105,
+        "open": 13986.895,
+        "high": 14129.597,
+        "low": 13815.229,
+        "change_pct": 2.19,
+        "volume": 78291093443,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3324.892,
+        "open": 3318.06,
+        "high": 3332.477,
+        "low": 3249.061,
+        "change_pct": 1.86,
+        "volume": 23061644766,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1471.069,
+        "open": 1475.568,
+        "high": 1478.051,
+        "low": 1430.004,
+        "change_pct": 1.39,
+        "volume": 1389145900,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-02-04",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4102.202,
+        "open": 4064.677,
+        "high": 4104.621,
+        "low": 4062.683,
+        "change_pct": 0.85,
+        "volume": 67425424400,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14156.273,
+        "open": 14072.41,
+        "high": 14173.766,
+        "low": 13958.08,
+        "change_pct": 0.21,
+        "volume": 81523878047,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3311.515,
+        "open": 3298.322,
+        "high": 3318.898,
+        "low": 3244.711,
+        "change_pct": -0.4,
+        "volume": 23731292772,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1453.476,
+        "open": 1452.976,
+        "high": 1455.124,
+        "low": 1432.597,
+        "change_pct": -1.2,
+        "volume": 1563905000,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "指数分化，2/4指数收红"
+  },
+  {
+    "date": "2026-02-05",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4075.917,
+        "open": 4075.025,
+        "high": 4088.904,
+        "low": 4048.939,
+        "change_pct": -0.64,
+        "volume": 59672223600,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13952.712,
+        "open": 14020.84,
+        "high": 14074.356,
+        "low": 13874.018,
+        "change_pct": -1.44,
+        "volume": 72622538063,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3260.278,
+        "open": 3277.721,
+        "high": 3288.375,
+        "low": 3238.784,
+        "change_pct": -1.55,
+        "volume": 20529520802,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1432.522,
+        "open": 1423.662,
+        "high": 1441.163,
+        "low": 1416.265,
+        "change_pct": -1.44,
+        "volume": 1519927800,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "4大指数全线下跌"
+  },
+  {
+    "date": "2026-02-06",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4065.583,
+        "open": 4040.299,
+        "high": 4095.03,
+        "low": 4029.973,
+        "change_pct": -0.25,
+        "volume": 55670980100,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13906.734,
+        "open": 13801.031,
+        "high": 14065.776,
+        "low": 13726.859,
+        "change_pct": -0.33,
+        "volume": 73034954834,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3236.464,
+        "open": 3222.884,
+        "high": 3288.032,
+        "low": 3199.144,
+        "change_pct": -0.73,
+        "volume": 20940122955,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1422.406,
+        "open": 1415.047,
+        "high": 1440.808,
+        "low": 1405.874,
+        "change_pct": -0.71,
+        "volume": 1303509900,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "4大指数全线下跌"
+  },
+  {
+    "date": "2026-02-09",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4123.09,
+        "open": 4103.54,
+        "high": 4123.159,
+        "low": 4093.056,
+        "change_pct": 1.41,
+        "volume": 57263258200,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14208.436,
+        "open": 14115.141,
+        "high": 14211.704,
+        "low": 14060.667,
+        "change_pct": 2.17,
+        "volume": 72636960194,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3332.77,
+        "open": 3299.597,
+        "high": 3340.329,
+        "low": 3276.567,
+        "change_pct": 2.98,
+        "volume": 23531193301,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1458.163,
+        "open": 1453.54,
+        "high": 1458.927,
+        "low": 1441.897,
+        "change_pct": 2.51,
+        "volume": 1574783900,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-02-10",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4128.373,
+        "open": 4127.766,
+        "high": 4134.338,
+        "low": 4117.564,
+        "change_pct": 0.13,
+        "volume": 52462096900,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14210.626,
+        "open": 14200.756,
+        "high": 14258.515,
+        "low": 14165.429,
+        "change_pct": 0.02,
+        "volume": 73300288412,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3320.537,
+        "open": 3321.884,
+        "high": 3348.483,
+        "low": 3320.537,
+        "change_pct": -0.37,
+        "volume": 24045837249,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1471.498,
+        "open": 1463.348,
+        "high": 1485.966,
+        "low": 1463.348,
+        "change_pct": 0.91,
+        "volume": 1177039100,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，3/4指数收红"
+  },
+  {
+    "date": "2026-02-11",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4131.985,
+        "open": 4124.428,
+        "high": 4142.561,
+        "low": 4122.428,
+        "change_pct": 0.09,
+        "volume": 50068527800,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14160.934,
+        "open": 14186.653,
+        "high": 14250.337,
+        "low": 14156.164,
+        "change_pct": -0.35,
+        "volume": 68193320105,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3284.735,
+        "open": 3312.643,
+        "high": 3324.182,
+        "low": 3284.239,
+        "change_pct": -1.08,
+        "volume": 22071512282,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1455.114,
+        "open": 1461.999,
+        "high": 1467.281,
+        "low": 1453.006,
+        "change_pct": -1.11,
+        "volume": 897850900,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "指数分化，1/4指数收红"
+  },
+  {
+    "date": "2026-02-12",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4134.018,
+        "open": 4136.99,
+        "high": 4140.593,
+        "low": 4124.131,
+        "change_pct": 0.05,
+        "volume": 52937011600,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14282.998,
+        "open": 14177.967,
+        "high": 14296.48,
+        "low": 14177.287,
+        "change_pct": 0.86,
+        "volume": 69625970218,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3328.063,
+        "open": 3294.571,
+        "high": 3334.354,
+        "low": 3292.677,
+        "change_pct": 1.32,
+        "volume": 22591739521,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1480.995,
+        "open": 1463.609,
+        "high": 1481.979,
+        "low": 1454.628,
+        "change_pct": 1.78,
+        "volume": 1001520900,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-02-13",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4082.073,
+        "open": 4115.924,
+        "high": 4123.844,
+        "low": 4079.77,
+        "change_pct": -1.26,
+        "volume": 50079947200,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14100.189,
+        "open": 14188.347,
+        "high": 14258.826,
+        "low": 14092.84,
+        "change_pct": -1.28,
+        "volume": 64063961614,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3275.958,
+        "open": 3309.429,
+        "high": 3323.369,
+        "low": 3275.289,
+        "change_pct": -1.57,
+        "volume": 20624958923,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1470.333,
+        "open": 1470.259,
+        "high": 1492.086,
+        "low": 1466.707,
+        "change_pct": -0.72,
+        "volume": 989661600,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "4大指数全线下跌"
+  },
+  {
+    "date": "2026-02-24",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4117.409,
+        "open": 4129.134,
+        "high": 4131.55,
+        "low": 4105.937,
+        "change_pct": 0.87,
+        "volume": 56632224900,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14291.565,
+        "open": 14313.862,
+        "high": 14376.957,
+        "low": 14214.415,
+        "change_pct": 1.36,
+        "volume": 71242598997,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3308.265,
+        "open": 3331.795,
+        "high": 3343.244,
+        "low": 3292.5,
+        "change_pct": 0.99,
+        "volume": 22240405558,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1465.365,
+        "open": 1493.453,
+        "high": 1493.774,
+        "low": 1453.55,
+        "change_pct": -0.34,
+        "volume": 1029596900,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，3/4指数收红"
+  },
+  {
+    "date": "2026-02-25",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4147.231,
+        "open": 4123.781,
+        "high": 4167.844,
+        "low": 4122.699,
+        "change_pct": 0.72,
+        "volume": 72478721400,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14475.865,
+        "open": 14322.242,
+        "high": 14512.845,
+        "low": 14314.152,
+        "change_pct": 1.29,
+        "volume": 79368851138,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3354.819,
+        "open": 3313.093,
+        "high": 3363.182,
+        "low": 3302.759,
+        "change_pct": 1.41,
+        "volume": 23205479475,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1473.285,
+        "open": 1468.511,
+        "high": 1481.291,
+        "low": 1454.413,
+        "change_pct": 0.54,
+        "volume": 1107588300,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-02-26",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4146.631,
+        "open": 4151.068,
+        "high": 4152.193,
+        "low": 4127.153,
+        "change_pct": -0.01,
+        "volume": 65170282600,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14503.786,
+        "open": 14495.858,
+        "high": 14536.076,
+        "low": 14408.875,
+        "change_pct": 0.19,
+        "volume": 79313407541,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3344.982,
+        "open": 3346.743,
+        "high": 3351.573,
+        "low": 3310.554,
+        "change_pct": -0.29,
+        "volume": 25161974420,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1485.865,
+        "open": 1478.726,
+        "high": 1494.749,
+        "low": 1456.033,
+        "change_pct": 0.85,
+        "volume": 1115413400,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "指数分化，2/4指数收红"
+  },
+  {
+    "date": "2026-02-27",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4162.882,
+        "open": 4128.897,
+        "high": 4166.234,
+        "low": 4128.36,
+        "change_pct": 0.39,
+        "volume": 68204764600,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14495.093,
+        "open": 14375.25,
+        "high": 14497.957,
+        "low": 14366.35,
+        "change_pct": -0.06,
+        "volume": 78110959637,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3310.305,
+        "open": 3303.977,
+        "high": 3326.585,
+        "low": 3292.892,
+        "change_pct": -1.04,
+        "volume": 24032083023,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1488.023,
+        "open": 1468.078,
+        "high": 1493.524,
+        "low": 1463.731,
+        "change_pct": 0.15,
+        "volume": 999977200,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "指数分化，2/4指数收红"
+  },
+  {
+    "date": "2026-03-02",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4182.591,
+        "open": 4151.801,
+        "high": 4188.77,
+        "low": 4131.368,
+        "change_pct": 0.47,
+        "volume": 86157921800,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14465.788,
+        "open": 14327.65,
+        "high": 14509.689,
+        "low": 14285.667,
+        "change_pct": -0.2,
+        "volume": 93379464716,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3294.161,
+        "open": 3257.051,
+        "high": 3319.908,
+        "low": 3257.051,
+        "change_pct": -0.49,
+        "volume": 27351491153,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1464.772,
+        "open": 1459.776,
+        "high": 1486.549,
+        "low": 1459.51,
+        "change_pct": -1.56,
+        "volume": 1342734800,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "指数分化，1/4指数收红"
+  },
+  {
+    "date": "2026-03-03",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4122.676,
+        "open": 4189.408,
+        "high": 4197.228,
+        "low": 4116.011,
+        "change_pct": -1.43,
+        "volume": 92113917000,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14022.392,
+        "open": 14498.698,
+        "high": 14526.057,
+        "low": 14007.648,
+        "change_pct": -3.07,
+        "volume": 97065894465,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3209.482,
+        "open": 3316.633,
+        "high": 3331.264,
+        "low": 3206.615,
+        "change_pct": -2.57,
+        "volume": 28637119972,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1388.41,
+        "open": 1467.764,
+        "high": 1469.603,
+        "low": 1385.593,
+        "change_pct": -5.21,
+        "volume": 1430240300,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "4大指数全线下跌"
+  },
+  {
+    "date": "2026-03-04",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4082.474,
+        "open": 4087.632,
+        "high": 4106.04,
+        "low": 4055.413,
+        "change_pct": -0.98,
+        "volume": 76516953100,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13917.752,
+        "open": 13854.374,
+        "high": 14112.021,
+        "low": 13854.374,
+        "change_pct": -0.75,
+        "volume": 74046401893,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3164.371,
+        "open": 3171.185,
+        "high": 3217.111,
+        "low": 3149.412,
+        "change_pct": -1.41,
+        "volume": 21733186383,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1381.558,
+        "open": 1380.13,
+        "high": 1407.003,
+        "low": 1376.111,
+        "change_pct": -0.49,
+        "volume": 1070558500,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "4大指数全线下跌"
+  },
+  {
+    "date": "2026-03-05",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4108.567,
+        "open": 4109.777,
+        "high": 4125.617,
+        "low": 4090.621,
+        "change_pct": 0.64,
+        "volume": 68974653500,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14088.839,
+        "open": 14160.198,
+        "high": 14202.762,
+        "low": 13999.702,
+        "change_pct": 1.23,
+        "volume": 75896647743,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3216.939,
+        "open": 3236.151,
+        "high": 3264.796,
+        "low": 3194.956,
+        "change_pct": 1.66,
+        "volume": 24166948932,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1405.353,
+        "open": 1418.883,
+        "high": 1423.612,
+        "low": 1397.755,
+        "change_pct": 1.72,
+        "volume": 1100698600,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-03-06",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4124.194,
+        "open": 4085.895,
+        "high": 4129.465,
+        "low": 4085.895,
+        "change_pct": 0.38,
+        "volume": 64676576000,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14172.627,
+        "open": 14015.543,
+        "high": 14212.844,
+        "low": 13969.341,
+        "change_pct": 0.59,
+        "volume": 72927891335,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3229.302,
+        "open": 3197.665,
+        "high": 3248.898,
+        "low": 3177.871,
+        "change_pct": 0.38,
+        "volume": 22276622596,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1414.394,
+        "open": 1396.594,
+        "high": 1422.001,
+        "low": 1396.594,
+        "change_pct": 0.64,
+        "volume": 969054900,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-03-09",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4096.602,
+        "open": 4098.699,
+        "high": 4106.534,
+        "low": 4052.545,
+        "change_pct": -0.67,
+        "volume": 79780355600,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14067.503,
+        "open": 13920.286,
+        "high": 14103.631,
+        "low": 13701.67,
+        "change_pct": -0.74,
+        "volume": 83734565606,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3208.582,
+        "open": 3152.717,
+        "high": 3220.015,
+        "low": 3111.883,
+        "change_pct": -0.64,
+        "volume": 25504546193,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1390.483,
+        "open": 1373.817,
+        "high": 1398.245,
+        "low": 1351.883,
+        "change_pct": -1.69,
+        "volume": 1184009400,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "4大指数全线下跌"
+  },
+  {
+    "date": "2026-03-10",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4123.138,
+        "open": 4098.587,
+        "high": 4123.958,
+        "low": 4098.587,
+        "change_pct": 0.65,
+        "volume": 67492219400,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14354.073,
+        "open": 14239.301,
+        "high": 14357.818,
+        "low": 14239.301,
+        "change_pct": 2.04,
+        "volume": 73622290201,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3306.141,
+        "open": 3281.944,
+        "high": 3308.747,
+        "low": 3272.99,
+        "change_pct": 3.04,
+        "volume": 23630427361,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1420.539,
+        "open": 1417.259,
+        "high": 1424.719,
+        "low": 1402.631,
+        "change_pct": 2.16,
+        "volume": 1215340300,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-03-11",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4133.433,
+        "open": 4123.666,
+        "high": 4135.839,
+        "low": 4112.8,
+        "change_pct": 0.25,
+        "volume": 70772716900,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14465.41,
+        "open": 14373.739,
+        "high": 14531.023,
+        "low": 14373.011,
+        "change_pct": 0.78,
+        "volume": 77097377661,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3349.529,
+        "open": 3318.413,
+        "high": 3388.103,
+        "low": 3318.413,
+        "change_pct": 1.31,
+        "volume": 23556722041,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1401.084,
+        "open": 1421.352,
+        "high": 1427.095,
+        "low": 1400.447,
+        "change_pct": -1.37,
+        "volume": 1297367900,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，3/4指数收红"
+  },
+  {
+    "date": "2026-03-12",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4129.103,
+        "open": 4133.2,
+        "high": 4141.649,
+        "low": 4103.164,
+        "change_pct": -0.1,
+        "volume": 78615118200,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14374.871,
+        "open": 14457.632,
+        "high": 14478.046,
+        "low": 14245.77,
+        "change_pct": -0.63,
+        "volume": 76880514232,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3317.522,
+        "open": 3357.033,
+        "high": 3358.771,
+        "low": 3286.767,
+        "change_pct": -0.96,
+        "volume": 22542505817,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1383.652,
+        "open": 1397.779,
+        "high": 1412.525,
+        "low": 1372.975,
+        "change_pct": -1.24,
+        "volume": 1175919300,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "4大指数全线下跌"
+  },
+  {
+    "date": "2026-03-13",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4095.449,
+        "open": 4117.574,
+        "high": 4134.079,
+        "low": 4086.847,
+        "change_pct": -0.82,
+        "volume": 79205476400,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14280.78,
+        "open": 14300.925,
+        "high": 14454.307,
+        "low": 14245.959,
+        "change_pct": -0.65,
+        "volume": 77422569126,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3310.278,
+        "open": 3296.503,
+        "high": 3342.854,
+        "low": 3296.114,
+        "change_pct": -0.22,
+        "volume": 22655297449,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1373.636,
+        "open": 1374.65,
+        "high": 1392.434,
+        "low": 1365.622,
+        "change_pct": -0.72,
+        "volume": 1200226300,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "4大指数全线下跌"
+  },
+  {
+    "date": "2026-03-16",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4084.786,
+        "open": 4092.249,
+        "high": 4096.133,
+        "low": 4048.087,
+        "change_pct": -0.26,
+        "volume": 73222709800,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14307.577,
+        "open": 14291.149,
+        "high": 14320.096,
+        "low": 14097.815,
+        "change_pct": 0.19,
+        "volume": 75301618572,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3357.022,
+        "open": 3323.979,
+        "high": 3360.354,
+        "low": 3284.048,
+        "change_pct": 1.41,
+        "volume": 20821772507,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1384.987,
+        "open": 1370.703,
+        "high": 1386.554,
+        "low": 1349.272,
+        "change_pct": 0.83,
+        "volume": 1095376200,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，3/4指数收红"
+  },
+  {
+    "date": "2026-03-17",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4049.907,
+        "open": 4086.295,
+        "high": 4108.4,
+        "low": 4049.58,
+        "change_pct": -0.85,
+        "volume": 67877122400,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14039.73,
+        "open": 14370.446,
+        "high": 14400.355,
+        "low": 14039.502,
+        "change_pct": -1.87,
+        "volume": 75319703764,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3280.059,
+        "open": 3385.712,
+        "high": 3390.021,
+        "low": 3279.875,
+        "change_pct": -2.29,
+        "volume": 20725685437,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1354.153,
+        "open": 1386.26,
+        "high": 1390.844,
+        "low": 1354.153,
+        "change_pct": -2.23,
+        "volume": 918465500,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "4大指数全线下跌"
+  },
+  {
+    "date": "2026-03-18",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4062.984,
+        "open": 4053.305,
+        "high": 4065.373,
+        "low": 4023.03,
+        "change_pct": 0.32,
+        "volume": 62387310200,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 14187.796,
+        "open": 14108.922,
+        "high": 14203.915,
+        "low": 13944.371,
+        "change_pct": 1.05,
+        "volume": 66605559837,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3346.365,
+        "open": 3307.822,
+        "high": 3350.556,
+        "low": 3274.26,
+        "change_pct": 2.02,
+        "volume": 19370269368,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1372.576,
+        "open": 1363.54,
+        "high": 1373.857,
+        "low": 1348.23,
+        "change_pct": 1.36,
+        "volume": 979986600,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-03-19",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 4006.552,
+        "open": 4028.542,
+        "high": 4042.022,
+        "low": 3994.165,
+        "change_pct": -1.39,
+        "volume": 66725542200,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13901.567,
+        "open": 14003.698,
+        "high": 14098.691,
+        "low": 13852.596,
+        "change_pct": -2.02,
+        "volume": 67934101768,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3309.103,
+        "open": 3311.445,
+        "high": 3361.215,
+        "low": 3295.453,
+        "change_pct": -1.11,
+        "volume": 19915356248,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1339.034,
+        "open": 1348.553,
+        "high": 1354.721,
+        "low": 1333.68,
+        "change_pct": -2.44,
+        "volume": 1105292300,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "4大指数全线下跌"
+  },
+  {
+    "date": "2026-03-20",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 3957.053,
+        "open": 4004.573,
+        "high": 4022.703,
+        "low": 3955.711,
+        "change_pct": -1.24,
+        "volume": 66679838700,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13866.202,
+        "open": 14021.456,
+        "high": 14144.989,
+        "low": 13856.487,
+        "change_pct": -0.25,
+        "volume": 73293460405,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3352.103,
+        "open": 3362.072,
+        "high": 3426.609,
+        "low": 3348.7,
+        "change_pct": 1.3,
+        "volume": 22540163023,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1318.307,
+        "open": 1344.93,
+        "high": 1347.367,
+        "low": 1317.405,
+        "change_pct": -1.55,
+        "volume": 1409109800,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "指数分化，1/4指数收红"
+  },
+  {
+    "date": "2026-03-23",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 3813.283,
+        "open": 3904.951,
+        "high": 3906.622,
+        "low": 3794.684,
+        "change_pct": -3.63,
+        "volume": 80473885000,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13345.514,
+        "open": 13619.944,
+        "high": 13758.975,
+        "low": 13274.177,
+        "change_pct": -3.76,
+        "volume": 85158454965,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3235.221,
+        "open": 3300.558,
+        "high": 3334.456,
+        "low": 3214.819,
+        "change_pct": -3.49,
+        "volume": 23966917084,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1261.438,
+        "open": 1292.892,
+        "high": 1305.793,
+        "low": 1254.848,
+        "change_pct": -4.31,
+        "volume": 1424810100,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "4大指数全线下跌"
+  },
+  {
+    "date": "2026-03-24",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 3881.28,
+        "open": 3849.631,
+        "high": 3881.424,
+        "low": 3807.994,
+        "change_pct": 1.78,
+        "volume": 68062203900,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13536.556,
+        "open": 13514.67,
+        "high": 13536.556,
+        "low": 13169.251,
+        "change_pct": 1.43,
+        "volume": 73071623317,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3251.545,
+        "open": 3266.932,
+        "high": 3270.191,
+        "low": 3155.271,
+        "change_pct": 0.5,
+        "volume": 20522547863,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1290.791,
+        "open": 1281.579,
+        "high": 1291.918,
+        "low": 1249.011,
+        "change_pct": 2.33,
+        "volume": 1171663000,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-03-25",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 3931.838,
+        "open": 3892.269,
+        "high": 3933.061,
+        "low": 3891.816,
+        "change_pct": 1.3,
+        "volume": 68834362600,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13801.001,
+        "open": 13669.053,
+        "high": 13835.031,
+        "low": 13666.842,
+        "change_pct": 1.95,
+        "volume": 72288882956,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3316.971,
+        "open": 3287.171,
+        "high": 3325.263,
+        "low": 3278.726,
+        "change_pct": 2.01,
+        "volume": 20629018561,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1315.412,
+        "open": 1299.631,
+        "high": 1326.649,
+        "low": 1299.626,
+        "change_pct": 1.91,
+        "volume": 1100570500,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-03-26",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 3889.084,
+        "open": 3924.962,
+        "high": 3937.104,
+        "low": 3880.573,
+        "change_pct": -1.09,
+        "volume": 61597398100,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13606.443,
+        "open": 13756.87,
+        "high": 13853.097,
+        "low": 13573.12,
+        "change_pct": -1.41,
+        "volume": 66666803450,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3272.488,
+        "open": 3299.031,
+        "high": 3347.23,
+        "low": 3263.996,
+        "change_pct": -1.34,
+        "volume": 18545832832,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1288.807,
+        "open": 1313.965,
+        "high": 1316.455,
+        "low": 1285.384,
+        "change_pct": -2.02,
+        "volume": 863177000,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "4大指数全线下跌"
+  },
+  {
+    "date": "2026-03-27",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 3913.724,
+        "open": 3852.094,
+        "high": 3924.108,
+        "low": 3852.094,
+        "change_pct": 0.63,
+        "volume": 56134296300,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13760.369,
+        "open": 13423.513,
+        "high": 13842.397,
+        "low": 13419.311,
+        "change_pct": 1.13,
+        "volume": 63025383844,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3295.88,
+        "open": 3236.37,
+        "high": 3323.333,
+        "low": 3228.411,
+        "change_pct": 0.71,
+        "volume": 16968830294,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1300.756,
+        "open": 1265.531,
+        "high": 1308.945,
+        "low": 1265.531,
+        "change_pct": 0.93,
+        "volume": 860307000,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-03-30",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 3923.287,
+        "open": 3884.277,
+        "high": 3924.289,
+        "low": 3872.776,
+        "change_pct": 0.24,
+        "volume": 59558947900,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13726.19,
+        "open": 13618.794,
+        "high": 13748.207,
+        "low": 13536.562,
+        "change_pct": -0.25,
+        "volume": 65306873290,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3273.355,
+        "open": 3254.431,
+        "high": 3281.393,
+        "low": 3224.599,
+        "change_pct": -0.68,
+        "volume": 17219385707,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1289.78,
+        "open": 1278.993,
+        "high": 1294.543,
+        "low": 1269.319,
+        "change_pct": -0.84,
+        "volume": 935720400,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "指数分化，1/4指数收红"
+  },
+  {
+    "date": "2026-03-31",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 3891.861,
+        "open": 3924.067,
+        "high": 3948.811,
+        "low": 3891.861,
+        "change_pct": -0.8,
+        "volume": 60670498300,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13478.056,
+        "open": 13683.681,
+        "high": 13783.968,
+        "low": 13478.056,
+        "change_pct": -1.81,
+        "volume": 66239708690,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3184.952,
+        "open": 3247.279,
+        "high": 3280.479,
+        "low": 3184.952,
+        "change_pct": -2.7,
+        "volume": 17816826549,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1256.327,
+        "open": 1283.899,
+        "high": 1296.034,
+        "low": 1256.327,
+        "change_pct": -2.59,
+        "volume": 958319000,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "4大指数全线下跌"
+  },
+  {
+    "date": "2026-04-01",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 3948.552,
+        "open": 3939.566,
+        "high": 3955.943,
+        "low": 3929.921,
+        "change_pct": 1.46,
+        "volume": 56461159800,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13706.52,
+        "open": 13731.387,
+        "high": 13740.975,
+        "low": 13603.785,
+        "change_pct": 1.7,
+        "volume": 65413025986,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3247.523,
+        "open": 3255.264,
+        "high": 3255.264,
+        "low": 3206.802,
+        "change_pct": 1.96,
+        "volume": 18012365918,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1298.198,
+        "open": 1290.638,
+        "high": 1302.871,
+        "low": 1282.313,
+        "change_pct": 3.33,
+        "volume": 982646100,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "大盘偏强，4/4指数收红"
+  },
+  {
+    "date": "2026-04-02",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 3919.285,
+        "open": 3940.799,
+        "high": 3952.576,
+        "low": 3900.116,
+        "change_pct": -0.74,
+        "volume": 54421283500,
+        "amount": 0
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13486.937,
+        "open": 13658.255,
+        "high": 13680.631,
+        "low": 13418.498,
+        "change_pct": -1.6,
+        "volume": 63489373985,
+        "amount": 0
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3172.649,
+        "open": 3229.6,
+        "high": 3229.679,
+        "low": 3155.13,
+        "change_pct": -2.31,
+        "volume": 17467543341,
+        "amount": 0
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1262.182,
+        "open": 1294.63,
+        "high": 1294.63,
+        "low": 1254.625,
+        "change_pct": -2.77,
+        "volume": 758811400,
+        "amount": 0
+      }
+    ],
+    "turnover_yi": 0,
+    "north": null,
+    "margin": null,
+    "industry": null,
+    "summary": "4大指数全线下跌"
+  },
+  {
+    "date": "2026-04-03",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 3919.2852,
+        "open": 3927.5923,
+        "high": 3929.5285,
+        "low": 3871.3004,
+        "change_pct": 0.0,
+        "volume": 492699082.0,
+        "amount": 713830332060.0,
+        "date": "20260403"
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13486.937,
+        "open": 13553.653,
+        "high": 13558.909,
+        "low": 13345.61,
+        "change_pct": 0.0,
+        "volume": 58538462285.0,
+        "amount": 942636328028.49,
+        "date": "20260403"
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3172.649,
+        "open": 3197.771,
+        "high": 3199.438,
+        "low": 3149.153,
+        "change_pct": 0.0,
+        "volume": 16182688712.0,
+        "amount": 434346343642.8,
+        "date": "20260403"
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1262.1815,
+        "open": 1270.9364,
+        "high": 1272.8369,
+        "low": 1254.7588,
+        "change_pct": 0.0,
+        "volume": 6706421.0,
+        "amount": 43238392108.0,
+        "date": "20260403"
+      }
+    ],
+    "turnover_yi": 21340.51,
+    "north": null,
+    "margin": null,
+    "industry": [
+      {
+        "name": "家具行业",
+        "change_pct": 0.15
+      },
+      {
+        "name": "玻璃行业",
+        "change_pct": -0.36
+      },
+      {
+        "name": "电子信息",
+        "change_pct": -0.51
+      },
+      {
+        "name": "纺织机械",
+        "change_pct": -0.54
+      },
+      {
+        "name": "陶瓷行业",
+        "change_pct": -0.55
+      },
+      {
+        "name": "仪器仪表",
+        "change_pct": -0.56
+      },
+      {
+        "name": "机械行业",
+        "change_pct": -0.61
+      },
+      {
+        "name": "次新股",
+        "change_pct": -0.77
+      },
+      {
+        "name": "酿酒行业",
+        "change_pct": -0.86
+      },
+      {
+        "name": "金融行业",
+        "change_pct": -0.88
+      },
+      {
+        "name": "有色金属",
+        "change_pct": -0.98
+      },
+      {
+        "name": "电子器件",
+        "change_pct": -1.14
+      },
+      {
+        "name": "公路桥梁",
+        "change_pct": -1.19
+      },
+      {
+        "name": "开发区",
+        "change_pct": -1.25
+      },
+      {
+        "name": "化纤行业",
+        "change_pct": -1.57
+      },
+      {
+        "name": "钢铁行业",
+        "change_pct": -1.68
+      },
+      {
+        "name": "发电设备",
+        "change_pct": -1.73
+      },
+      {
+        "name": "商业百货",
+        "change_pct": -1.73
+      },
+      {
+        "name": "汽车制造",
+        "change_pct": -1.82
+      },
+      {
+        "name": "其它行业",
+        "change_pct": -1.82
+      },
+      {
+        "name": "飞机制造",
+        "change_pct": -1.87
+      },
+      {
+        "name": "家电行业",
+        "change_pct": -1.87
+      },
+      {
+        "name": "化工行业",
+        "change_pct": -1.96
+      },
+      {
+        "name": "服装鞋类",
+        "change_pct": -2.0
+      },
+      {
+        "name": "生物制药",
+        "change_pct": -2.11
+      },
+      {
+        "name": "交通运输",
+        "change_pct": -2.13
+      },
+      {
+        "name": "医疗器械",
+        "change_pct": -2.14
+      },
+      {
+        "name": "食品行业",
+        "change_pct": -2.18
+      },
+      {
+        "name": "水泥行业",
+        "change_pct": -2.32
+      },
+      {
+        "name": "电器行业",
+        "change_pct": -2.39
+      },
+      {
+        "name": "房地产",
+        "change_pct": -2.41
+      }
+    ],
+    "summary": "4大指数全线下跌；成交21341亿·活跃"
+  }
+]
