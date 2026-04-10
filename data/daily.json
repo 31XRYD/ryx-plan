@@ -3367,5 +3367,188 @@
       }
     ],
     "summary": "4大指数全线下跌；成交21341亿·活跃"
+  },
+  {
+    "date": "2026-04-10",
+    "indices": [
+      {
+        "name": "上证指数",
+        "code": "sh000001",
+        "close": 3966.1712,
+        "open": 3985.464,
+        "high": 4011.0243,
+        "low": 3979.814,
+        "change_pct": 0.0,
+        "volume": 546415541.0,
+        "amount": 955664107214.0,
+        "date": "20260410"
+      },
+      {
+        "name": "深证成指",
+        "code": "sz399001",
+        "close": 13996.266,
+        "open": 14098.016,
+        "high": 14382.61,
+        "low": 14095.882,
+        "change_pct": 0.0,
+        "volume": 66751097781.0,
+        "amount": 1367174715576.323,
+        "date": "20260410"
+      },
+      {
+        "name": "创业板指",
+        "code": "sz399006",
+        "close": 3323.299,
+        "open": 3355.073,
+        "high": 3470.719,
+        "low": 3354.765,
+        "change_pct": 0.0,
+        "volume": 20539106713.0,
+        "amount": 647882946479.37,
+        "date": "20260410"
+      },
+      {
+        "name": "科创50",
+        "code": "sh000688",
+        "close": 1343.9462,
+        "open": 1363.5766,
+        "high": 1382.937,
+        "low": 1362.3965,
+        "change_pct": 0.0,
+        "volume": 8471659.0,
+        "amount": 75598570047.0,
+        "date": "20260410"
+      }
+    ],
+    "turnover_yi": 30463.2,
+    "north": null,
+    "margin": null,
+    "industry": [
+      {
+        "name": "电器行业",
+        "change_pct": 3.13
+      },
+      {
+        "name": "家具行业",
+        "change_pct": 2.67
+      },
+      {
+        "name": "玻璃行业",
+        "change_pct": 2.28
+      },
+      {
+        "name": "医疗器械",
+        "change_pct": 2.13
+      },
+      {
+        "name": "机械行业",
+        "change_pct": 2.04
+      },
+      {
+        "name": "纺织行业",
+        "change_pct": 1.91
+      },
+      {
+        "name": "其它行业",
+        "change_pct": 1.91
+      },
+      {
+        "name": "汽车制造",
+        "change_pct": 1.83
+      },
+      {
+        "name": "化纤行业",
+        "change_pct": 1.77
+      },
+      {
+        "name": "摩托车",
+        "change_pct": 1.74
+      },
+      {
+        "name": "物资外贸",
+        "change_pct": 1.68
+      },
+      {
+        "name": "发电设备",
+        "change_pct": 1.59
+      },
+      {
+        "name": "电子信息",
+        "change_pct": 1.56
+      },
+      {
+        "name": "金融行业",
+        "change_pct": 1.48
+      },
+      {
+        "name": "石油行业",
+        "change_pct": 1.42
+      },
+      {
+        "name": "综合行业",
+        "change_pct": 1.4
+      },
+      {
+        "name": "船舶制造",
+        "change_pct": 1.35
+      },
+      {
+        "name": "房地产",
+        "change_pct": 1.3
+      },
+      {
+        "name": "酒店旅游",
+        "change_pct": 1.27
+      },
+      {
+        "name": "仪器仪表",
+        "change_pct": 1.16
+      },
+      {
+        "name": "电子器件",
+        "change_pct": 1.13
+      },
+      {
+        "name": "纺织机械",
+        "change_pct": 1.05
+      },
+      {
+        "name": "次新股",
+        "change_pct": 0.98
+      },
+      {
+        "name": "塑料制品",
+        "change_pct": 0.97
+      },
+      {
+        "name": "家电行业",
+        "change_pct": 0.91
+      },
+      {
+        "name": "开发区",
+        "change_pct": 0.83
+      },
+      {
+        "name": "供水供气",
+        "change_pct": 0.81
+      },
+      {
+        "name": "化工行业",
+        "change_pct": 0.78
+      },
+      {
+        "name": "飞机制造",
+        "change_pct": 0.76
+      },
+      {
+        "name": "商业百货",
+        "change_pct": 0.75
+      },
+      {
+        "name": "传媒娱乐",
+        "change_pct": 0.67
+      }
+    ],
+    "summary": "4大指数全线下跌；成交30463亿·活跃"
   }
 ]
